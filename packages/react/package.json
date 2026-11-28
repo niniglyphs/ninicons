@@ -1,7 +1,7 @@
 {
   "name": "@ninicons/react",
-  "version": "1.0.1",
-  "description": "Ninicons as React components: 3,000+ icons in seven styles, one weight prop",
+  "version": "1.0.2",
+  "description": "Ninicons as React components: nearly 3,000 icons in seven styles, one weight prop",
   "license": "MIT",
   "author": "Sayantan Roy",
   "homepage": "https://niniglyphs.com/use/",

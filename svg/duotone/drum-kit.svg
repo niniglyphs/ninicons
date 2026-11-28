@@ -4,5 +4,5 @@
   <path d="M6.25 4.5a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0M7 4.5h.01" fill="currentColor"/>
   <path d="M24.25 4.5a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0M25 4.5h.01" fill="currentColor"/>
   <rect x="4" y="16" width="24" height="11" rx="2"/>
-  <path d="M4 16L10 27L16 16L22 27L28 16"/>
+  <path d="M4.5 16.75L10 27L16 16L22 27L27.5 16.75"/>
 </svg>

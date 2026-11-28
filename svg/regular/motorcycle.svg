@@ -2,5 +2,5 @@
   <circle cx="7" cy="22" r="4"/>
   <circle cx="25" cy="22" r="4"/>
   <path d="M4.5 15.5H12L14.5 12H19.5L23 15.5L21 22H13Z"/>
-  <path d="M25 22L21 9H24"/>
+  <path d="M23.75 18.25L21 9H24"/>
 </svg>

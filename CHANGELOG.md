@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.2 (2026-11-28): Limbs stop at the outline
+
+Every person figure keeps its arms, legs and props outside the body, the owl and the bicycle are drawn again, and joins, overlaps and bold clogs are fixed. Nothing is added, renamed or removed.
+
+80 icons redrawn: acorn, alarm-clock, atom, barn, barrel, bicycle, climbing, clock-snooze, container-registry, cowboy-hat, cursor-click, distributed-trace, donut, door-emergency-exit, drum-kit, environment-sandbox, fan, gender-male, graduation-cap, guitar-acoustic, hazard-biohazard, heart-organ, kidney, lecture, lighthouse, microscope, molecule, motorcycle, owl, person, person-basketball, person-bike, person-boxing, person-dance, person-elderly, person-fall, person-golf, person-hike, person-jump, person-kick, person-lift, person-man, person-meditating, person-pair, person-point, person-pregnant, person-push-stroller, person-raise-hand, person-read, person-row, person-run, person-sit, person-squat, person-stairs, person-stretch, person-surf, person-tennis, person-walk, person-wave, person-woman, person-woman-walk, person-yoga, perspective, pin-cushion, scaffolding, screwdriver, seatbelt, ski, snail, snowboard, spotlight, submarine, swimming, tai-chi, text-to-image, ukulele, virus, vr-headset, wheelchair, whistle.
+
 ## v1.0.1 (2026-11-06): A second look
 
 Every icon looked at again in all seven styles, and the drawings that fell short redrawn. Nothing is added, renamed or removed.

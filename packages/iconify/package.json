@@ -1,7 +1,7 @@
 {
   "name": "@ninicons/iconify",
-  "version": "1.0.1",
-  "description": "Ninicons as an Iconify collection (prefix nini): 3,000+ icons in seven styles for Tailwind CSS, UnoCSS, Astro Icon and Iconify",
+  "version": "1.0.2",
+  "description": "Ninicons as an Iconify collection (prefix nini): nearly 3,000 icons in seven styles for Tailwind CSS, UnoCSS, Astro Icon and Iconify",
   "license": "MIT",
   "author": "Sayantan Roy",
   "homepage": "https://niniglyphs.com/use/",

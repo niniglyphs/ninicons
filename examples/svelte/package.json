@@ -7,7 +7,7 @@
     "build": "vite build"
   },
   "dependencies": {
-    "@ninicons/svelte": "^1.0.1",
+    "@ninicons/svelte": "^1.0.2",
     "svelte": "^5.0.0"
   },
   "devDependencies": {
